@@ -16,6 +16,8 @@ validation:
   boolean: ':attribute skal være true eller false.'
   distinct: ':attribute har en duplikeret værdi.'
   exists: 'Den valgte :attribute er ugyldig.'
+  file_too_large: ':attribute er for stor.'
+  file_upload_failed: ':attribute kunne ikke uploades.'
   filled: ':attribute-feltet skal have en værdi.'
   in: 'Den valgte :attribute er ugyldig.'
   not_in: 'Den valgte :attribute er ugyldig.'
