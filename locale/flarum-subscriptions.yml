@@ -5,6 +5,10 @@
 flarum-subscriptions:
   email:
     new_post:
+      html:
+        body: "{poster_display_name} har skrevet i en diskussion, du følger: [{title}]({url}).\n\nDu får ikke flere påmindelser om diskussionen, før du har læst de nye indlæg.\n"
+      plain:
+        body: "{poster_display_name} har skrevet i en diskussion, du følger: {title}.\n\nLæs det nye her:\n{url}\n\n---\n\n{content}\n\n---\n\nDu får ikke flere påmindelser om diskussionen, før du har læst de nye indlæg.\n"
       subject: '[Nyt indlæg] {title}'
   forum:
     badge:

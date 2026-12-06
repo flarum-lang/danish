@@ -9,9 +9,17 @@ flarum-suspend:
   email:
     no_reason_given: 'Ingen årsag blev givet til suspenderingen.'
     suspended:
+      html:
+        body: 'Du er blevet suspenderet fra {forumTitle} med denne begrundelse:'
+      plain:
+        body: "Du er blevet suspenderet med denne begrundelse:\n\n---\n{suspension_message}\n---\n"
       subject: 'Din konto er suspenderet'
     unsuspended:
-      subject: 'Din konto er blevet suspenderet'
+      html:
+        body: 'Din suspendering er ophævet. Du er velkommen tilbage på [{forumTitle}]({forum_url}), når du er klar.'
+      plain:
+        body: "Din suspendering er ophævet. Du kan komme tilbage til forummet via linket herunder:\n\n{forum_url}\n"
+      subject: 'Din suspendering er ophævet'
   forum:
     notifications:
       user_suspended_indefinite_text: 'Du er blevet suspenderet for altid'
@@ -26,6 +34,7 @@ flarum-suspend:
       placeholder_optional: Valgfri
       reason: 'Årsag til suspendering'
       status_heading: Suspenderingsstatus
+      submit_button: '=> core.ref.save_changes'
       title: 'Suspendér {username}'
     suspension_info:
       dismiss_button: Afvis

@@ -21,6 +21,7 @@ flarum-likes:
       unlike_link: 'Fjern ''Synes godt om'''
       you_text: dig
     post_likes:
+      load_more_button: '=> core.ref.load_more'
       title: 'Brugere som synes godt om dette'
     settings:
       notify_post_liked_label: 'Nogen synes godt om et af mine indlæg'
