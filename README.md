@@ -55,6 +55,7 @@ php flarum cache:clear
 | Extension | Status |
 | --- | --- |
 | [`flarum/approval`](https://github.com/flarum/approval) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/da/flarum-approval/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/flarum-approval/da/) |
+| [`flarum/bbcode`](https://github.com/flarum/bbcode) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/da/flarum-bbcode/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/flarum-bbcode/da/) |
 | [`flarum/emoji`](https://github.com/flarum/emoji) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/da/flarum-emoji/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/flarum-emoji/da/) |
 | [`flarum/extension-manager`](https://github.com/flarum/extension-manager) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/da/flarum-extension-manager/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/flarum-extension-manager/da/) |
 | [`flarum/flags`](https://github.com/flarum/flags) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/da/flarum-flags/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/flarum-flags/da/) |
@@ -78,6 +79,9 @@ php flarum cache:clear
 
 | Extension | Status |
 | --- | --- |
+| [`fof/byobu`](https://github.com/FriendsOfFlarum/byobu) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/da/fof-byobu/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/fof-byobu/da/) |
+| [`fof/polls`](https://github.com/FriendsOfFlarum/polls) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/da/fof-polls/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/fof-polls/da/) |
+| [`fof/upload`](https://github.com/FriendsOfFlarum/upload) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/da/fof-upload/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/fof-upload/da/) |
 
 <!-- fof-extensions-list-stop -->
 
@@ -88,6 +92,8 @@ php flarum cache:clear
 
 | Extension | Status |
 | --- | --- |
+| [`ernestdefoe/detour`](https://github.com/ernestdefoe/detour) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/da/ernestdefoe-detour/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/ernestdefoe-detour/da/) |
+| [`ernestdefoe/gatehouse`](https://github.com/ernestdefoe/gatehouse) | [![Translation status](https://weblate.rob006.net/widgets/flarum2/da/ernestdefoe-gatehouse/svg-badge.svg)](https://weblate.rob006.net/projects/flarum2/ernestdefoe-gatehouse/da/) |
 
 <!-- various-extensions-list-stop -->
 
